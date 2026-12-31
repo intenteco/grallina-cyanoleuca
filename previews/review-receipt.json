@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 188160,
-    "path": "\\\\?\\C:\\github\\eco-intent\\grallina-cyanoleuca\\dist\\grallina-cyanoleuca.10d",
+    "path": "\\/?/<workspace>/eco-intent/grallina-cyanoleuca/dist/grallina-cyanoleuca.10d",
     "sha256": "a3076add83b55700fe2aaff3773033a06de88c7e7607c5651d9f98fa67e95856"
   },
   "textures": {

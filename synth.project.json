@@ -3,7 +3,7 @@
   "name": "grallina-cyanoleuca",
   "domain": "biosphere",
   "work_packet": "TW-20",
-  "entity_iri": "https://ecopunk.org/entity/taxa/grallina-cyanoleuca",
+  "entity_iri": "https://ns.civics.au/ecopunk/entity/taxa/grallina-cyanoleuca",
   "entry_source": "source/grallina-cyanoleuca.vibe",
   "actuation_source": "source/actuation.vibe",
   "manifest": "manifest.q42.yaml",

@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/grallina-cyanoleuca"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/grallina-cyanoleuca"
 "@type": "HypermediaAssetManifest"
 name: "grallina-cyanoleuca"
 slug: "grallina-cyanoleuca"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:432ae25daa101ae335bc45e2650925ef1db69cb75eee83f5de49d70b104a3c93"
   pre_upgrade_sha256: "432ae25daa101ae335bc45e2650925ef1db69cb75eee83f5de49d70b104a3c93"
+
+spatial_boundaries:
+  aabb_min_m: [-0.0493, 0.0, -0.1546]
+  aabb_max_m: [0.0493, 0.1881, 0.1527]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"
